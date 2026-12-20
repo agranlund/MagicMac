@@ -615,7 +615,7 @@ int main(int argc, char *argv[])
 	
 	/* -w oder -c */
 
-	if (argc >= 2 && argv[1][0] == '-')
+	if (argc >= 2 && argv[1][0] == '-' && isalpha(argv[1][1]))
 	{
 		c = toupper(argv[1][1]);
 		if (c == 'C')
